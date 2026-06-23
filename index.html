@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR-kode generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>QR-kode generator</h1>
+      <p class="subtitle">Legg til nettsteder og generer QR-koder – ingen koding nødvendig.</p>
+    </header>
+
+    <section class="card add-form">
+      <h2>Legg til nettsted</h2>
+      <form id="add-form">
+        <div class="field">
+          <label for="site-name">Navn (valgfritt)</label>
+          <input type="text" id="site-name" placeholder="F.eks. Min blogg" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="site-url">Nettadresse</label>
+          <input type="url" id="site-url" placeholder="https://eksempel.no" required autocomplete="off">
+        </div>
+        <button type="submit" class="btn btn-primary">Legg til</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <h2>Mine QR-koder</h2>
+        <span id="site-count" class="badge">0</span>
+      </div>
+      <div id="empty-state" class="empty-state">
+        <p>Ingen nettsteder lagt til ennå.</p>
+        <p class="hint">Skriv inn en URL over for å komme i gang.</p>
+      </div>
+      <ul id="site-list" class="site-list" hidden></ul>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
