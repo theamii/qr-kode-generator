@@ -2,9 +2,11 @@
 
 En enkel nettleser-app for å lage QR-koder som peker til nettsteder.
 
+**Live-app:** [https://theamii.github.io/qr-kode-generator/](https://theamii.github.io/qr-kode-generator/)
+
 ## Kom i gang
 
-1. Åpne `index.html` i nettleseren (dobbeltklikk på filen).
+1. Åpne appen i nettleseren via lenken over, eller åpne `index.html` lokalt.
 2. Skriv inn nettadresse og eventuelt et navn.
 3. Klikk **Legg til** for å generere QR-koden.
 4. Bruk **Last ned PNG** for å lagre QR-koden.
